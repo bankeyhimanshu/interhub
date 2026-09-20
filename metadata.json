@@ -1,0 +1,6 @@
+{
+  "name": "InternHub",
+  "description": "Verified, skill-based internship platform for Indian colleges, students and companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
